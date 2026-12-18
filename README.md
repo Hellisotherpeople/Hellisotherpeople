@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-I'm a big fan of NLP, AI, debate, and rougelike video games. 
+I'm a big fan of NLP, AI, debate, and roguelike video games. 
 
 
 ![My github stats](https://github-readme-stats.vercel.app/api?username=Hellisotherpeople)
