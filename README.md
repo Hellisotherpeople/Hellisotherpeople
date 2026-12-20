@@ -4,6 +4,8 @@
 
 *Agents & memory · LLM decoding & sampling · Text-to-image/video generation · Datasets, retrieval & mech interp*
 
+[![Website](https://img.shields.io/badge/Site-18181b?style=flat-square)](https://hellisotherpeople.github.io/)
+[![Sampling Lab](https://img.shields.io/badge/Sampling_Lab-0f766e?style=flat-square)](https://hellisotherpeople.github.io/sampling/)
 [![Google Scholar](https://img.shields.io/badge/Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=uHozRV4AAAAJ)
 [![X](https://img.shields.io/badge/@Hellisotherpe10-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/Hellisotherpe10)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/allen-roush-27721011b/)
