@@ -4,7 +4,7 @@
 
 > *"Hell is other people's code"* - Jean-Paul Sartre, if he were a software engineer
 >
-> **Location:** Accelerating past the Kardashev Type I boundary (Portland, OR)
+> **Location:** Accelerating past the Kardashev Type I boundary
 
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=flat&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=uHozRV4AAAAJ)
 [![X / Twitter](https://img.shields.io/badge/@Hellisotherpe10-000000?style=flat&logo=x&logoColor=white)](https://x.com/Hellisotherpe10)
