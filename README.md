@@ -12,11 +12,11 @@
 
 ---
 
-**Selected Signal**
+**Achievements**
 - **Decoding & Inference:** Min-P (*ICLR '25 Oral*, 4th) · Antislop (*ICLR '26*, 2nd) · XTC (*NeurIPS '26*, shared 1st) · Long-Context Sampling (*NeurIPS '26 E&D*, 1st) · DRY (shared 1st)
 - **Agents, Memory & Datasets:** AndroidWorld 100% (*NeurIPS '26 AIWILD*) · DeepDebater (*AAAI '26*, 1st) · **OpenDebateEvidence** (*NeurIPS '24 D&B*, 1st, 3.5M+ docs)
 - **Multimodal, Interp & Architectures:** Mirage Probes (*ICML '26 Spotlight*) · LaDi text-to-image/video (1st) · Psychometric SJTs (*EMNLP '26*) · NdLinear · Refusal-Gated Decoding · CoGate
-- **Media:** Co-host of [The Information Bottleneck](https://www.the-information-bottleneck.com/) (77+ technical episodes with LeCun, Schmidhuber, Stoica, Koller, Manning, Cho, Szegedy, and others)
+- **Podcast:** Co-host of [The Information Bottleneck](https://www.the-information-bottleneck.com/) with Ravid Shwartz-Ziv (77+ deep technical episodes)
 
 ---
 
@@ -46,6 +46,33 @@
 | **Let The Model Choose** · **Sampling at Infinite Temp (KL*)** | 1st | Preprints | Under review |
 | **CoGate: Confidence-Gated Co-Decoding** | 3rd | Preprint | [arXiv](https://arxiv.org/abs/2607.28529) |
 | **The Weights Must Flow** · **NdLinear** | 3rd / Co-author | Preprints | [NdLinear](https://arxiv.org/abs/2503.17353) |
+
+</details>
+
+<details>
+<summary><strong>The Information Bottleneck Podcast (77+ episodes — guest list)</strong></summary>
+<br>
+
+Co-hosted with Ravid Shwartz-Ziv at [the-information-bottleneck.com](https://www.the-information-bottleneck.com/).
+
+**Headline guests:**
+- **Yann LeCun** (Turing Award laureate, NYU / founding director Meta FAIR)
+- **Jürgen Schmidhuber** (co-inventor of LSTM, KAUST — two-part episode)
+- **Ion Stoica** (UC Berkeley, co-founder Databricks & Anyscale, Spark / Ray / LMArena)
+- **Daphne Koller** (founder/CEO insitro, co-founder Coursera, MacArthur Fellow)
+- **Christopher Manning** (Stanford, GloVe, former Director Stanford AI Lab)
+- **Max Welling** (UvA, co-inventor of VAE, co-founder CuspAI)
+- **Christian Szegedy** (co-founder xAI, Inception/GoogLeNet, Math Inc.)
+- **Kyunghyun Cho** (NYU, co-inventor of GRU & neural machine translation attention)
+- **Surya Ganguli** (Stanford, co-author of original 2015 diffusion model paper)
+- **John Platt** (Distinguished Scientist, Google — Platt scaling, SMO)
+- **Michael Bronstein** (Oxford DeepMind Professor, geometric deep learning, AITHYRA)
+- **Stefano Soatto** (VP AWS AI, UCLA) · **Zachary Lipton** (CMU, co-founder Abridge) · **Sara Hooker** (Cohere For AI)
+- **Yuandong Tian** (Meta FAIR / Recursive Superintelligence) · **Frank Hutter** (Prior Labs, co-inventor of AdamW) · **Stella Biderman** (EleutherAI)
+- **Rao Kambhampati** (ASU, former AAAI President) · **Stefano Ermon** (Stanford, co-founder Inception Labs) · **John Langford** (MSR, Vowpal Wabbit)
+- **Dhruv Batra** (Yutori, Meta FAIR) · **Sasha Rush** (Cornell / Cursor) · **Nathan Lambert** (Ai2, OLMo/Tülu) · **Zhuang Liu** (Princeton, DenseNet/ConvNeXt) · **Phillip Isola** (MIT, pix2pix) · **Qichao Hu** (CEO, SES AI)
+
+**Also featured:** Anastasios Angelopoulos (LMArena), Benny Chen (Fireworks AI), Rohan Anil (Shampoo / Gemini), Andrew Dai (DeepMind), Alexia Jolicoeur-Martineau (Microsoft), Andy Hall (Stanford), Julian Togelius (NYU), Daniel Litt (UofT), Julia Kempe (NYU/FAIR), Tal Linzen (NYU/Google), Peyman Milanfar (Google), Brendan O'Donoghue (DeepMind), Dimitris Papailiopoulos (MSR/UW-Madison), Jean-Francois Puget (NVIDIA), Charles Frye (Modal), Pierre-Carl Langlais (Pleias), Joseph Suarez (PufferAI), Florian Brand & Will Brown (Prime Intellect), David Holzmüller (Inria), Oded Rechavi (TAU), Alex Imas (Chicago Booth), Wenhu Chen (Waterloo, MMLU-Pro/MMMU), Mengye Ren (NYU), Jesse Lai (Sony AI), Yaroslav Bulatov, Naomi Saphra (Harvard Kempner), Tanishq Abraham (Sophont.ai), Fred Sala (Snorkel AI), Bayan Bruss (Capital One), David Mezzetti (NeuML/txtai), Cody Blakeney (DatologyAI), Niloofar Mireshghallah (CMU), Atlas Wang (UT Austin / XTX), Alex Alemi (Deep VIB), Jonas Geiping (ELLIS Tübingen), Jack Morris (Cornell, vec2text), Randall Balestriero (Brown, LeJEPA), Ahmad Beirami, Aran Nayebi (CMU), Tal Kachman, Ariel Noyman (MIT Media Lab), Nadav Timor (Weizmann).
 
 </details>
 
