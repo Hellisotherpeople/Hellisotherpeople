@@ -125,7 +125,7 @@ Co-hosted with Ravid Shwartz-Ziv · [Website](https://www.the-information-bottle
 - **Naomi Saphra** ([Ep · Mar 13, 2026](https://www.the-information-bottleneck.com/p/training-is-nothing-like-learning-c1e)) — Harvard Kempner Institute, LLM training dynamics & grokking
 - **Niloofar Mireshghallah** ([Ep · Jan 7, 2026](https://www.the-information-bottleneck.com/p/ep21-privacy-in-the-age-of-agents-5bd)) — CMU professor, privacy & contextual integrity in LLM agents
 - **Jack Morris** ([Ep · Nov 3, 2025](https://www.the-information-bottleneck.com/p/ep12-adversarial-attacks-and-compression-46f)) — Cornell, creator of **vec2text** (embedding inversion)
-- **Ahmad Beirami** ([Ep · Oct 13, 2025](https://www.the-information-bottleneck.com/p/ep8-rl-with-ahmad-beirami-c55)) — ex-Google DeepMind, theory of best-of-*n* sampling & RL alignment
+- **Ahmad Beirami** ([Ep · Oct 7, 2025](https://www.the-information-bottleneck.com/p/ep8-rl-with-ahmad-beirami-c55)) — ex-Google DeepMind, theory of best-of-*n* sampling & RL alignment
 - **David Holzmüller** ([Ep · Sep 3, 2026](https://www.the-information-bottleneck.com/p/which-tabular-model-should-you-actually-e82)) — Inria, co-creator of **RealMLP** & the **TabArena** benchmark
 - **Jesse Lai** ([Ep · May 10, 2026](https://www.the-information-bottleneck.com/p/the-principles-of-diffusion-models-614)) — Sony AI, co-author of *"The Principles of Diffusion Models"* monograph
 - **Andrew Lampinen** ([Ep · Dec 18, 2026](https://www.the-information-bottleneck.com/p/do-models-think-like-us-with-andrew-8e42881c)) — ex-DeepMind / Anthropic, cognitive science & LLM reasoning
