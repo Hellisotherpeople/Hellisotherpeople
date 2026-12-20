@@ -30,7 +30,7 @@
 | **Long-Context Generation Is a Sampling Problem** | 1st | NeurIPS 2026 (E&D) | [arXiv](https://arxiv.org/abs/2611.22148) · [Code](https://github.com/Hellisotherpeople/long-context-sampling) |
 | **Antislop: Identifying & Eliminating Repetitive Patterns in LLMs** | 2nd | ICLR 2026 | [arXiv](https://arxiv.org/abs/2510.15061) · [Code](https://github.com/Hellisotherpeople/antislop-sampler) |
 | **Turning Up the Heat: Min-P Sampling** | 4th | ICLR 2025 (**Oral**) | [arXiv](https://arxiv.org/abs/2407.01082) · [Code](https://github.com/Hellisotherpeople/minp_paper) |
-| **OpenDebateEvidence: Massive-Scale Argument Mining Dataset** | 1st | NeurIPS 2024 (D&B) | [arXiv](https://arxiv.org/abs/2406.14657) · [Dataset](https://huggingface.co/datasets/Hellisotherpeople/OpenDebateEvidence-Annotated) |
+| **OpenDebateEvidence: Massive-Scale Argument Mining Dataset** | 1st | NeurIPS 2024 (D&B) | [arXiv](https://arxiv.org/abs/2406.14657) · [Dataset](https://huggingface.co/datasets/Hellisotherpeople/OpenDebateEvidence-Anonymized) |
 | **Measure What Matters: Psychometric Evaluation of AI** | Co-author | EMNLP 2026 Findings | [arXiv](https://arxiv.org/abs/2510.22170) |
 | **Trust, but Verify: Mobile Agents Solve AndroidWorld (100%)** | Co-author | NeurIPS 2026 (AIWILD) | [arXiv](https://arxiv.org/abs/2602.07787) |
 | **Mirage Probes: How Vision Models Fake Visual Understanding** | Co-author | ICML 2026 Wksp (**Spotlight**) | [arXiv](https://arxiv.org/abs/2606.13870) |
