@@ -88,14 +88,3 @@ Co-hosted with Ravid Shwartz-Ziv at [the-information-bottleneck.com](https://www
 - **[`fog-of-war`](https://github.com/Hellisotherpeople/fog-of-war)** · **[`Geist`](https://github.com/Hellisotherpeople/Geist)** · **[`Language-games`](https://github.com/Hellisotherpeople/Language-games)** - Python roguelikes & word-vector games
 
 </details>
-
-<details>
-<summary><strong>Research Focus</strong></summary>
-<br>
-
-- **Autonomous Agents & Memory:** long-horizon task execution, cognitive separation, agent memory, and inference-time model routing
-- **Decoding & Inference:** truncation & head-aware sampling, repetition suppression, safety-preserving decoding, and secure co-decoding
-- **Generative Media & Multimodal:** LLM-directed text-to-image/video generation (`LaDi`), constrained creative decoding, and VLM visual grounding (`Mirage Probes`)
-- **Data, Retrieval & Architectures:** million-scale argument corpora (`OpenDebateEvidence`, `DebateSum`), semantic knowledge graphs, `NdLinear`, and dynamic LoRA/base training
-
-</details>
